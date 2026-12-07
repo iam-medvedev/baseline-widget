@@ -13,7 +13,7 @@
   "devDependencies": {
     "@types/bun": "^1.4.5",
     "@types/signale": "^1.4.7",
-    "prettier": "^3.10.1",
+    "prettier": "^3.10.2",
     "typescript": "^7.0.2"
   }
 }
