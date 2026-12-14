@@ -5,7 +5,7 @@
     "build": "bun run ./src/generate.ts"
   },
   "dependencies": {
-    "baseline-status": "^1.2.0",
+    "baseline-status": "^1.2.1",
     "playwright": "^1.65.2",
     "signale": "^1.4.0",
     "web-features": "^3.50.0"
